@@ -4,12 +4,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Résumé — Rozina Punjwani</title>
-<meta name="description" content="Rozina Punjwani's résumé: 8+ years of marketing, media and design across Canada, the UAE and Pakistan.">
+
+<title>Résumé | Rozina Punjwani — Marketing & Brand Strategy</title>
+<meta name="description" content="Rozina Punjwani is a marketing and brand professional with 8+ years of international experience in integrated campaigns, brand strategy, media planning, B2B marketing and creative leadership across Canada, the UAE and Pakistan.">
+
+<meta name="author" content="Rozina Punjwani">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://creafic.github.io/rozinapunjwani/resume.html">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Résumé | Rozina Punjwani">
+<meta property="og:description" content="Marketing strategy, brand development, integrated campaigns and creative leadership.">
+<meta property="og:url" content="https://creafic.github.io/rozinapunjwani/resume.html">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -24,7 +34,7 @@
   --shadow:0 10px 30px rgba(31,27,46,.08);
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme:dark) {
   :root:not([data-theme="light"]) {
     --bg:#14121c;
     --surface:#1d1a29;
@@ -38,13 +48,13 @@
 }
 
 * {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
+html {scroll-behavior:smooth;scroll-padding-top:24px}
 
 body {
   background:var(--bg);
   color:var(--ink);
   font-family:Inter,system-ui,sans-serif;
-  line-height:1.55;
+  line-height:1.6;
   -webkit-font-smoothing:antialiased;
 }
 
@@ -54,6 +64,11 @@ h1,h2,h3,h4 {
 }
 
 a {color:inherit}
+a:focus-visible,button:focus-visible {
+  outline:3px solid var(--accent);
+  outline-offset:4px;
+}
+
 .wrap {max-width:1000px;margin:0 auto;padding:0 20px}
 section {padding:64px 0}
 
@@ -74,7 +89,7 @@ h2 {
 
 .lead {
   color:var(--muted);
-  max-width:60ch;
+  max-width:65ch;
   margin-bottom:34px;
 }
 
@@ -90,6 +105,7 @@ h2 {
 .btn {
   display:inline-flex;
   align-items:center;
+  justify-content:center;
   gap:8px;
   padding:11px 20px;
   border-radius:999px;
@@ -109,21 +125,32 @@ h2 {
 .btn.accent {background:var(--accent);border-color:var(--accent);color:#fff}
 
 /* Hero */
-.hero {padding:36px 0 20px}
+
+.hero {padding:36px 0 30px}
 
 .hero h1 {
   font-size:clamp(2.2rem,6.5vw,4.4rem);
   line-height:1.04;
-  max-width:16ch;
+  max-width:18ch;
 }
 
 .hero h1 em {font-style:normal;color:var(--accent)}
 
+.hero .headline {
+  color:var(--accent-2);
+  font-size:.88rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  margin-top:18px;
+  max-width:75ch;
+}
+
 .hero p {
-  margin-top:20px;
+  margin-top:18px;
   color:var(--muted);
-  max-width:62ch;
-  font-size:1.06rem;
+  max-width:72ch;
+  font-size:1.02rem;
 }
 
 .chips {
@@ -146,6 +173,7 @@ h2 {
 a.chip:hover {border-color:var(--accent);color:var(--accent)}
 
 /* Global footprint */
+
 .map-card {
   background:var(--surface);
   border:1px solid var(--line);
@@ -185,7 +213,10 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 }
 
 .arc.b {stroke:var(--accent-2)}
-@keyframes dash {to {stroke-dashoffset:-26}}
+
+@keyframes dash {
+  to {stroke-dashoffset:-26}
+}
 
 .pulse {
   transform-origin:center;
@@ -199,6 +230,7 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 }
 
 /* Timeline */
+
 .timeline {
   position:relative;
   display:grid;
@@ -265,6 +297,7 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 }
 
 .tag {
+  display:inline-block;
   padding:3px 10px;
   border-radius:999px;
   background:var(--bg);
@@ -273,7 +306,7 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
   letter-spacing:.08em;
 }
 
-.step h3 {font-size:1.25rem;margin-top:6px}
+.step h3 {font-size:1.25rem;margin-top:7px}
 
 .step .co {
   color:var(--accent-2);
@@ -285,19 +318,20 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 
 .step ul {
   margin-top:12px;
-  padding-left:18px;
+  padding-left:19px;
   color:var(--muted);
   font-size:.93rem;
 }
 
-.step li {margin-bottom:5px}
+.step li {margin-bottom:7px}
+.step li:last-child {margin-bottom:0}
 .step li b {color:var(--ink);font-weight:600}
 
 .step p.desc {
   margin-top:12px;
   color:var(--muted);
   font-size:.93rem;
-  line-height:1.6;
+  line-height:1.65;
 }
 
 .step.now {
@@ -317,10 +351,16 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 .step.now .tag {background:transparent;border-color:rgba(255,255,255,.35)}
 .step.now::before {background:var(--accent);border-color:var(--bg)}
 
-.more {margin-top:26px;font-size:.95rem;color:var(--muted)}
+.more {
+  margin-top:26px;
+  font-size:.95rem;
+  color:var(--muted);
+}
+
 .more a {color:var(--accent);font-weight:600}
 
 /* Core pillars */
+
 .pillars {
   display:grid;
   grid-template-columns:repeat(2,1fr);
@@ -334,10 +374,11 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
   border:1px solid var(--line);
 }
 
-.pillar h3 {font-size:1.1rem;margin-bottom:4px}
+.pillar h3 {font-size:1.1rem;margin-bottom:7px}
 .pillar p {color:var(--muted);font-size:.9rem}
 
 /* Education */
+
 .grid2 {
   display:grid;
   grid-template-columns:repeat(2,1fr);
@@ -352,9 +393,9 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
   box-shadow:var(--shadow);
 }
 
-.card .tag {display:inline-block;margin-bottom:8px}
+.card .tag {margin-bottom:8px}
 .card h3 {font-size:1.08rem}
-.card p {color:var(--muted);font-size:.9rem;margin-top:2px}
+.card p {color:var(--muted);font-size:.9rem;margin-top:4px}
 
 .gpa {
   display:inline-block;
@@ -365,6 +406,7 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 }
 
 /* Certifications */
+
 .certs {
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -382,7 +424,8 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 .cert b {display:block;font-size:.95rem}
 .cert span {color:var(--muted);font-size:.85rem}
 
-/* Community and recognition */
+/* Community */
+
 .community-grid {
   display:grid;
   grid-template-columns:repeat(2,1fr);
@@ -398,10 +441,11 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 }
 
 .community-card h3 {font-size:1.08rem}
-.community-card p {color:var(--muted);font-size:.9rem;margin-top:5px}
-.community-card .tag {display:inline-block;margin-bottom:8px}
+.community-card p {color:var(--muted);font-size:.9rem;margin-top:7px}
+.community-card .tag {margin-bottom:8px}
 
 /* CTA */
+
 .cta {
   text-align:center;
   background:var(--ink);
@@ -411,7 +455,7 @@ a.chip:hover {border-color:var(--accent);color:var(--accent)}
 }
 
 .cta h2 {margin-bottom:8px}
-.cta p {opacity:.75;margin-bottom:24px}
+.cta p {opacity:.8;margin-bottom:24px}
 
 .cta .row {
   display:flex;
@@ -431,6 +475,7 @@ footer {
 }
 
 /* Reveal animation */
+
 .reveal {
   opacity:0;
   transform:translateY(22px);
@@ -448,13 +493,27 @@ footer {
   .step {padding:20px 18px}
 }
 
+@media (max-width:480px) {
+  .wrap {padding:0 16px}
+  .hero {padding-top:24px}
+  .hero h1 {font-size:2.5rem}
+  .top .btn {font-size:.8rem;padding:9px 14px}
+  .step .meta {font-size:.72rem}
+  .map-card {padding:15px}
+  .cta {padding:38px 18px}
+}
+
 @media (prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
   .reveal {opacity:1;transform:none;transition:none}
   .arc,.pulse {animation:none}
+  .btn {transition:none}
 }
 
 @media print {
-  body {background:#fff;color:#000}
+  @page {margin:15mm}
+
+  body {background:#fff;color:#000;font-size:10pt}
   .top,.cta {display:none}
   .reveal {opacity:1!important;transform:none!important}
   section {padding:22px 0}
@@ -475,6 +534,8 @@ footer {
   .step.now ul,
   .step.now li b,
   .step.now p.desc {color:#000}
+
+  a {text-decoration:none}
 }
 </style>
 </head>
@@ -482,25 +543,36 @@ footer {
 <body>
 <div class="wrap">
 
-  <div class="top">
+  <!-- TOP NAVIGATION -->
+  <nav class="top" aria-label="Page navigation">
     <a class="btn" href="index.html">← Back to site</a>
-    <button class="btn primary" onclick="window.print()">Print / Save as PDF</button>
-  </div>
+    <button class="btn primary" type="button" onclick="window.print()">
+      Print / Save as PDF
+    </button>
+  </nav>
+
+  <main>
 
   <!-- HERO -->
   <header class="hero reveal">
     <div class="eyebrow">Résumé · Rozina Punjwani</div>
+
     <h1>Anatomy of a <em>marketing leader.</em></h1>
 
+    <div class="headline">
+      Marketing &amp; Brand Strategy | Integrated Campaigns | Creative &amp; Digital Marketing
+    </div>
+
     <p>
-      Strategic marketing professional with 8+ years of international experience across Canada, the UAE and Pakistan. My background brings together brand stewardship, multi-channel campaign execution, media strategy, creative direction and cross-functional program management across B2B and B2C environments, including retail, technology and FMCG.
+      Marketing and brand professional with 8+ years of international experience across Canada, the UAE and Pakistan, spanning retail, CPG, B2B technology, financial services and global advertising agencies. Experienced in developing integrated marketing strategies, managing multi-channel campaigns, strengthening brand positioning and translating consumer insights into commercial opportunities. Combines strategic marketing expertise with hands-on creative direction, digital execution, media planning and cross-functional leadership. Seneca Polytechnic Business Marketing graduate with Honors and a 3.8 CGPA.
     </p>
 
     <div class="chips">
       <span class="chip">North York, ON</span>
-      <a class="chip" href="mailto:punjwanirozina@gmail.com">punjwanirozina@gmail.com</a>
+      <a class="chip" href="tel:+19052996192">+1 905 299 6192</a>
+      <a class="chip" href="mailto:punjwanirozina@gmail.com">Email</a>
       <a class="chip" href="https://www.linkedin.com/in/rozinapunjwani/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="chip" href="projects.html">Portfolio</a>
+      <a class="chip" href="index.html">Portfolio</a>
     </div>
   </header>
 
@@ -508,12 +580,16 @@ footer {
   <section id="footprint">
     <div class="eyebrow reveal">Global footprint</div>
     <h2 class="reveal">Three markets, one playbook</h2>
+
     <p class="lead reveal">
-      8+ years of work across Canada, the UAE and Pakistan, adapting strategy to local audiences while keeping the brand consistent.
+      8+ years of professional experience across Canada, the UAE and Pakistan, bringing together international agency experience, regional marketing execution and hands-on brand ownership.
     </p>
 
     <div class="map-card reveal">
-      <svg viewBox="0 0 800 330" role="img" aria-label="Map connecting Canada, the UAE and Pakistan">
+      <svg viewBox="0 0 800 330" role="img" aria-labelledby="map-title map-desc">
+        <title id="map-title">Professional experience across three markets</title>
+        <desc id="map-desc">A visual connection between Canada, the United Arab Emirates and Pakistan.</desc>
+
         <defs>
           <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
             <circle cx="2" cy="2" r="1.6" fill="var(--line)"/>
@@ -527,21 +603,33 @@ footer {
 
         <circle class="pulse" cx="120" cy="125" r="8" fill="var(--accent)"/>
         <circle cx="120" cy="125" r="9" fill="var(--accent)" stroke="var(--surface)" stroke-width="3"/>
+
         <text x="120" y="98" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="20" fill="var(--ink)">Canada</text>
 
         <circle class="pulse" cx="668" cy="238" r="8" fill="var(--accent-2)"/>
         <circle cx="668" cy="238" r="9" fill="var(--accent-2)" stroke="var(--surface)" stroke-width="3"/>
+
         <text x="660" y="280" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="20" fill="var(--ink)">UAE</text>
 
         <circle class="pulse" cx="728" cy="238" r="8" fill="var(--accent)"/>
         <circle cx="728" cy="238" r="9" fill="var(--accent)" stroke="var(--surface)" stroke-width="3"/>
+
         <text x="736" y="206" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="20" fill="var(--ink)">Pakistan</text>
       </svg>
 
       <div class="legend">
-        <div><b>Canada</b>Mini Moes · A1 Dynamics</div>
-        <div><b>UAE</b>ADCOMM DMCC</div>
-        <div><b>Pakistan</b>Grand Insight · Starcom · Omnicom · Creafic · Funfox</div>
+        <div>
+          <b>Canada</b>
+          Mini Moes · A1 Dynamics
+        </div>
+        <div>
+          <b>UAE</b>
+          ADCOMM DMCC
+        </div>
+        <div>
+          <b>Pakistan</b>
+          Grand Insight · Creafic · Funfox · Manhattan International · Brainchild Communications
+        </div>
       </div>
     </div>
   </section>
@@ -550,8 +638,9 @@ footer {
   <section id="path">
     <div class="eyebrow reveal">Career pathway</div>
     <h2 class="reveal">From agency floor to brand leadership</h2>
+
     <p class="lead reveal">
-      Global networks sharpened the craft; hands-on brand ownership put it to work.
+      Global advertising networks built the foundation in media strategy, consumer insights and account management. Subsequent roles expanded into integrated marketing, brand development, creative leadership and regional campaign ownership.
     </p>
 
     <div class="timeline">
@@ -561,123 +650,157 @@ footer {
         <h4>Canadian Experience</h4>
       </div>
 
-      <div class="step now reveal">
+      <!-- MINI MOES -->
+      <article class="step now reveal">
         <div class="meta">
           <span>2026</span>
-          <span class="tag">Canada</span>
+          <span class="tag">Canada · Toronto</span>
         </div>
+
         <h3>Marketing &amp; Advertising Manager</h3>
         <div class="co">Mini Moes</div>
-        <ul>
-          <li>Lead regional marketing planning and manage the marketing calendar across two Toronto locations, contributing to a 20% increase in customer acquisition.</li>
-          <li>Develop and execute integrated multi-channel campaigns across digital, social media, email and local marketing, maintaining consistent brand messaging and promotional execution.</li>
-          <li>Partner with leadership, sales teams and external vendors to align marketing initiatives with business objectives, promotional priorities and customer acquisition goals.</li>
-          <li>- Analyze campaign performance using Google Analytics 4 and marketing data to evaluate effectiveness, identify growth opportunities and optimize marketing strategies.</li>
-        </ul>
-      </div>
 
-      <div class="step reveal">
+        <ul>
+          <li>Own the regional marketing campaign calendar, local brand positioning and promotional offers across multiple GTA locations, managing external print and media vendors and coaching a team of two, contributing to a <b>20% increase in customer acquisition and lead pipeline.</b></li>
+
+          <li>Coordinate multi-location rollouts, creative briefs and deliverable timelines across internal teams, store-level partners and vendors, ensuring consistent brand standards and on-time launches.</li>
+
+          <li>Partner with sales and leadership teams to align promotional messaging across print, email, local store marketing and digital touchpoints, delivering executive ROI and campaign performance reports through Google Analytics 4.</li>
+        </ul>
+      </article>
+
+      <!-- A1 DYNAMICS -->
+      <article class="step reveal">
         <div class="meta">
           <span>2024 – 2025</span>
-          <span class="tag">Canada</span>
+          <span class="tag">Canada · Toronto</span>
         </div>
+
         <h3>Marketing Specialist</h3>
         <div class="co">A1 Dynamics Ltd.</div>
+
         <ul>
-          <li>Developed and executed B2B marketing strategies and demand generation initiatives to strengthen brand visibility, increase partner engagement and support business growth.</li>
-          <li>Planned and produced integrated marketing communications, including digital campaigns, email marketing, lead-nurturing content, blogs and sales enablement materials for Microsoft Dynamics and LS Central solutions.</li>
-          <li>Led a comprehensive website redesign using WordPress and Elementor, overseeing website structure, UX improvements and content optimization, contributing to a 40% increase in organic traffic.</li>
-          <li>- Collaborated with internal stakeholders and technology partners to develop marketing initiatives, communicate complex business solutions and support go-to-market objectives.</li>
+          <li>Led a full corporate website redesign and UX architecture overhaul using WordPress and Elementor, increasing organic traffic by <b>40%</b> and helping shorten B2B sales cycles.</li>
+
+          <li>Developed B2B partnership frameworks, executive presentation decks and sales enablement materials tailored to Microsoft Dynamics and LS Central clients and technology partners.</li>
+
+          <li>Built and deployed multi-stage email marketing and lead-nurturing workflows using HubSpot CRM and Mailchimp, conducting competitive analysis to support go-to-market initiatives.</li>
         </ul>
-      </div>
+      </article>
 
       <!-- INTERNATIONAL EXPERIENCE -->
       <div class="section-divider reveal">
         <h4>International Experience: 2017 – 2022</h4>
       </div>
 
-      <div class="step reveal">
+      <!-- FUNFOX -->
+      <article class="step reveal">
         <div class="meta">
           <span>2021 – 2022</span>
           <span class="tag">Pakistan</span>
         </div>
+
         <h3>Graphic Designer &amp; Content Developer</h3>
         <div class="co">Funfox Program <small>· Excellencia Learning</small></div>
-        <p class="desc">
-          Designed branded educational content, preschool learning worksheets and digital communication assets for Excellencia Learning, aligning creative materials with K–8 and international learning standards.
-        </p>
-      </div>
 
-      <div class="step reveal">
+        <ul>
+          <li>Led insight-driven branded content, visual storytelling assets and multi-channel promotional campaigns, contributing to a <b>25% increase in student enrollment</b> and sustaining strong term renewals.</li>
+
+          <li>Designed digital and print layouts, presentations and educational communications materials aligned with international brand and quality standards, while coaching a team member.</li>
+        </ul>
+      </article>
+
+      <!-- CREAFIC -->
+      <article class="step reveal">
         <div class="meta">
           <span>2018 – 2021</span>
-          <span class="tag">Pakistan</span>
+          <span class="tag">Pakistan · Self-employed</span>
         </div>
-        <h3>Founder &amp; Creative Director</h3>
-        <div class="co">Creafic – Design Solutions</div>
-        <p class="desc">
-          Led an independent design practice delivering brand identities, packaging and marketing collateral across healthcare, retail, non-profit and education. Directed public-welfare creative work, including crisis-response assets for the Red Cross Netherlands.
-        </p>
-      </div>
 
-      <div class="step reveal">
+        <h3>Founder &amp; Creative Lead</h3>
+        <div class="co">Creafic <small>· Design Solutions</small></div>
+
+        <ul>
+          <li>Founded and directed a brand and design consultancy delivering brand identities, corporate identity systems, packaging, infographics and out-of-home campaign collateral across healthcare, nonprofit, retail, education and tourism.</li>
+
+          <li>Led end-to-end creative execution for Red Cross Netherlands public-welfare, Heat Wave and crisis-response campaigns, managing client briefs, budgets, creative production schedules and vendor quality reviews.</li>
+        </ul>
+      </article>
+
+      <!-- GRAND INSIGHT -->
+      <article class="step reveal">
         <div class="meta">
           <span>2017 – 2018</span>
           <span class="tag">Pakistan</span>
         </div>
+
         <h3>Assistant Marketing Manager</h3>
         <div class="co">Grand Insight</div>
-        <p class="desc">
-          Supported integrated marketing campaigns across e-commerce, IT services and automotive parts, coordinating campaign execution, marketing communications and client requirements across multiple projects.
-        </p>
-      </div>
+
+        <ul>
+          <li>Planned and executed <b>eight integrated digital and traditional marketing campaigns</b> for an e-commerce and IT services firm serving the automotive sector, translating consumer insights into 4Ps promotional strategies.</li>
+
+          <li>Managed cross-functional projects from briefing through launch, coordinating stakeholders, timelines, creative approvals and budgets, and presenting strategic recommendations to senior leadership.</li>
+        </ul>
+      </article>
 
       <!-- EARLY CAREER -->
       <div class="section-divider reveal">
         <h4>Early Career: 2014 – 2017</h4>
       </div>
 
-      <div class="step reveal">
+      <!-- ADCOMM -->
+      <article class="step reveal">
         <div class="meta">
           <span>2016 – 2017</span>
-          <span class="tag">UAE</span>
+          <span class="tag">UAE · Dubai</span>
         </div>
+
         <h3>Media Executive</h3>
         <div class="co">ADCOMM DMCC</div>
-        <p class="desc">
-          Developed annual client media frameworks using Ipsos market intelligence, managed campaign budgets and supported the retail launch strategy for Alcatel Mobile, capturing an estimated 45%+ Share of Voice (SOV).
-        </p>
-      </div>
 
-      <div class="step reveal">
+        <ul>
+          <li>Managed enterprise client accounts and promotional budgets across the GCC, planning and executing the multi-channel TV and radio retail launch of Alcatel Mobile, achieving an estimated <b>45%+ share of voice</b>, alongside campaigns for Jewel Corner.</li>
+        </ul>
+      </article>
+
+      <!-- MANHATTAN -->
+      <article class="step reveal">
         <div class="meta">
-          <span>2015 – 2016</span>
+          <span>2015</span>
           <span class="tag">Pakistan</span>
         </div>
+
         <h3>Account Executive</h3>
         <div class="co">Manhattan International Pvt. Ltd. <small>· Omnicom Media Group</small></div>
-        <p class="desc">
-          Served as a strategic liaison for automotive and banking accounts, coordinating integrated campaign rollouts across print, TV, radio and digital channels.
-        </p>
-      </div>
 
-      <div class="step reveal">
+        <ul>
+          <li>Served as a strategic liaison for premium banking and financial services and automotive clients, coordinating multi-channel campaign rollouts, production timelines and compliance approvals across print, television and radio.</li>
+        </ul>
+      </article>
+
+      <!-- BRAINCHILD -->
+      <article class="step reveal">
         <div class="meta">
           <span>2014 – 2015</span>
           <span class="tag">Pakistan</span>
         </div>
+
         <h3>Associate Media Planner</h3>
         <div class="co">Brainchild Communications <small>· Starcom Worldwide</small></div>
-        <p class="desc">
-          Managed FMCG media strategies for Tang and Cadbury, leveraging Kantar and Euromonitor data and coordinating multi-channel media plans associated with a 30% seasonal sales uplift.
-        </p>
-      </div>
+
+        <ul>
+          <li>Partnered on global Mondelez CPG portfolios, including Tang, Cadbury and Perk, using Kantar and AC Nielsen insights to develop annual brand plans and seasonal promotional activations contributing to a <b>30% seasonal sales uplift.</b></li>
+
+          <li>Managed localized media plans across TV, radio and OOH with approximately <b>$40K CAD in monthly media budgets</b>, preparing competitive market audits and executive ROI evaluations.</li>
+        </ul>
+      </article>
 
     </div>
 
     <p class="more reveal">
-      Campaign case studies (Tang, Cadbury, A1 Dynamics, Red Cross Netherlands, Alcatel):
-      <a href="projects.html">see the portfolio →</a>
+      Selected campaign experience includes Tang, Cadbury, Alcatel Mobile, Red Cross Netherlands, Pirelli and Jewel Corner.
+      <a href="projects.html">Explore projects and case studies →</a>
     </p>
   </section>
 
@@ -685,30 +808,41 @@ footer {
   <section id="pillars">
     <div class="eyebrow reveal">Core pillars</div>
     <h2 class="reveal">What I bring to a team</h2>
+
     <p class="lead reveal">
-      A blend of strategic thinking, creative execution and coordinated delivery.
+      A combination of strategic thinking, commercial awareness, creative execution and coordinated delivery.
     </p>
 
     <div class="pillars">
-      <div class="pillar reveal">
-        <h3>B2B / B2C Strategy</h3>
-        <p>Objectives, audiences and messaging that hold up in both boardrooms and checkout pages.</p>
-      </div>
 
-      <div class="pillar reveal">
-        <h3>Go-To-Market Planning</h3>
-        <p>Launch plans that connect media, retail and digital into one coordinated push.</p>
-      </div>
+      <article class="pillar reveal">
+        <h3>Marketing &amp; Brand Strategy</h3>
+        <p>
+          Brand positioning, integrated marketing communications, promotional planning, 4Ps strategy, go-to-market initiatives and multi-location brand consistency.
+        </p>
+      </article>
 
-      <div class="pillar reveal">
-        <h3>UX Architecture</h3>
-        <p>Websites structured to guide visitors toward the next step, improve usability and support search visibility.</p>
-      </div>
+      <article class="pillar reveal">
+        <h3>Campaign &amp; Project Leadership</h3>
+        <p>
+          Multi-channel campaign planning, creative briefing, workback schedules, budget coordination, vendor management, stakeholder alignment and quality control.
+        </p>
+      </article>
 
-      <div class="pillar reveal">
-        <h3>Brand Stewardship &amp; Creative</h3>
-        <p>Consistent brand experiences through scalable creative templates, visual standards and coordinated vendor execution.</p>
-      </div>
+      <article class="pillar reveal">
+        <h3>Consumer Insights &amp; Marketing Analytics</h3>
+        <p>
+          Consumer and category research, competitive analysis, Kantar, Nielsen, Ipsos, Google Analytics 4, campaign reporting and ROI evaluation.
+        </p>
+      </article>
+
+      <article class="pillar reveal">
+        <h3>Digital &amp; Creative Execution</h3>
+        <p>
+          Website strategy and UX architecture, WordPress, Elementor, HubSpot, Mailchimp, Adobe Creative Cloud, InDesign, Illustrator, Photoshop and Canva.
+        </p>
+      </article>
+
     </div>
   </section>
 
@@ -716,38 +850,41 @@ footer {
   <section id="education">
     <div class="eyebrow reveal">Education</div>
     <h2 class="reveal">Learning across three countries</h2>
+
     <p class="lead reveal">
-      Academic foundations in business, marketing and management.
+      Academic foundations in business administration, marketing and management.
     </p>
 
     <div class="grid2">
-      <div class="card reveal">
+
+      <article class="card reveal">
         <span class="tag">Canada</span>
         <h3>Diploma in Business Marketing</h3>
         <p>Seneca Polytechnic | 2024 – 2025</p>
-        <span class="gpa">CGPA 3.8 · Honors</span>
-      </div>
+        <span class="gpa">CGPA 3.8 · Dean's and Honors List</span>
+      </article>
 
-      <div class="card reveal">
+      <article class="card reveal">
         <span class="tag">Pakistan</span>
-        <h3>Bachelor of Business Administration</h3>
+        <h3>Bachelor of Business Administration (BBA)</h3>
         <p>SZABIST | 2010 – 2014</p>
-        <span class="gpa">CGPA 3.53 · Academic scholarship</span>
-      </div>
+        <span class="gpa">CGPA 3.53 · Academic Scholarship</span>
+      </article>
 
-      <div class="card reveal">
+      <article class="card reveal">
         <span class="tag">USA</span>
         <h3>Undergraduate Coursework – Marketing Studies</h3>
         <p>Collin College | 2023</p>
-        <span class="gpa">CGPA 4.0 · President's &amp; Dean's List recognition</span>
-      </div>
+        <span class="gpa">CGPA 4.0 · President's &amp; Dean's List</span>
+      </article>
 
-      <div class="card reveal">
+      <article class="card reveal">
         <span class="tag">USA</span>
         <h3>Graduate-Level Coursework (MBA)</h3>
         <p>Indiana State University | 2022</p>
         <span class="gpa">CGPA 4.0 · 100% Scholarship &amp; Graduate Assistantship</span>
-      </div>
+      </article>
+
     </div>
   </section>
 
@@ -755,40 +892,43 @@ footer {
   <section id="certs">
     <div class="eyebrow reveal">Certifications</div>
     <h2 class="reveal">Always current</h2>
+
     <p class="lead reveal">
-      Continued learning across marketing, creative tools and emerging technology.
+      Continued professional development across marketing, advertising, creative production and emerging technology.
     </p>
 
     <div class="certs">
-      <div class="cert reveal">
-        <b>LinkedIn Writing Certification</b>
-        <span>LinkedIn · 2024</span>
-      </div>
 
-      <div class="cert reveal">
-        <b>Graphic Designing Certification</b>
-        <span>NIST (National Institute of Skilled Training) · 2017</span>
-      </div>
-
-      <div class="cert reveal">
-        <b>Google Ads Display Certification</b>
-        <span>Google · 2025</span>
-      </div>
-
-      <div class="cert reveal">
+      <article class="cert reveal">
         <b>Inbound Marketing Certification</b>
         <span>HubSpot Academy · 2025</span>
-      </div>
+      </article>
 
-      <div class="cert reveal">
+      <article class="cert reveal">
+        <b>Google Ads Display Certification</b>
+        <span>Google · 2025</span>
+      </article>
+
+      <article class="cert reveal">
+        <b>Writing for the Web</b>
+        <span>LinkedIn Learning · 2024</span>
+      </article>
+
+      <article class="cert reveal">
         <b>Career Essentials in Generative AI</b>
         <span>Microsoft &amp; LinkedIn · 2024</span>
-      </div>
+      </article>
 
-      <div class="cert reveal">
+      <article class="cert reveal">
         <b>Introduction to Generative AI</b>
         <span>Google Cloud · 2024</span>
-      </div>
+      </article>
+
+      <article class="cert reveal">
+        <b>Graphic Designing Certification</b>
+        <span>NIST · 2017</span>
+      </article>
+
     </div>
   </section>
 
@@ -796,8 +936,9 @@ footer {
   <section id="community">
     <div class="eyebrow reveal">Community &amp; recognition</div>
     <h2 class="reveal">Giving back through outreach and design</h2>
+
     <p class="lead reveal">
-      Beyond the day job, I put marketing, creative and communication skills to work for community and institutional causes.
+      Beyond professional marketing and creative work, I have contributed to community development, environmental education and public-welfare communication initiatives.
     </p>
 
     <div class="community-grid">
@@ -806,7 +947,7 @@ footer {
         <span class="tag">Outreach · Education</span>
         <h3>Girl Guides Association</h3>
         <p>
-          Managed community outreach and environmental education programs, supporting local awareness and volunteer engagement.
+          Contributed to community outreach and environmental education initiatives, supporting awareness, engagement and volunteer activities.
         </p>
         <p><strong>Recognition:</strong> Commendation Certificate</p>
       </article>
@@ -815,39 +956,56 @@ footer {
         <span class="tag">Design · Communications</span>
         <h3>Aga Khan Development Network (AKDN)</h3>
         <p>
-          Designed visual collateral and communication assets to support institutional initiatives and community programs.
+          Contributed visual assets and communication materials supporting institutional initiatives and community programs.
         </p>
       </article>
 
       <article class="community-card reveal">
         <span class="tag">Award · Recognition</span>
-        <h3>Young Leaders’ &amp; Entrepreneurs’ Summit</h3>
+        <h3>Young Leaders' &amp; Entrepreneurs' Summit</h3>
         <p>
-          Recognition and award associated with the Young Leaders’ &amp; Entrepreneurs’ Summit.
+          Won the Advertising Competition, recognizing creative thinking and advertising capabilities.
+        </p>
+      </article>
+
+      <article class="community-card reveal">
+        <span class="tag">Public Welfare · Creative Campaigns</span>
+        <h3>Red Cross Netherlands</h3>
+        <p>
+          Led creative execution for Heat Wave and crisis-response awareness campaigns, combining visual communication and public-welfare messaging.
         </p>
       </article>
 
     </div>
 
     <p class="more reveal">
-      More public-welfare creative work, including the Red Cross Netherlands heat wave campaign:
-      <a href="projects.html">see the portfolio →</a>
+      Explore public-welfare campaign work and creative projects:
+      <a href="projects.html">View selected projects →</a>
     </p>
   </section>
 
   <!-- CTA -->
-  <section>
+  <section id="contact">
     <div class="cta reveal">
       <h2>Let's build something that grows.</h2>
-      <p>Open to full-time and contract marketing opportunities in the GTA/Toronto.</p>
+
+      <p>
+        Open to permanent, full-time opportunities in Marketing Management, Brand Management and Campaign Management across the GTA.
+      </p>
 
       <div class="row">
         <a class="btn accent" href="mailto:punjwanirozina@gmail.com">Get in touch</a>
-        <a class="btn" href="https://www.linkedin.com/in/rozinapunjwani/" target="_blank" rel="noopener">LinkedIn</a>
+
+        <a class="btn" href="https://www.linkedin.com/in/rozinapunjwani/" target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+
         <a class="btn" href="projects.html">View portfolio</a>
       </div>
     </div>
   </section>
+
+  </main>
 
   <footer>
     © 2026 Rozina Punjwani · <a href="index.html">Back to site</a>
@@ -856,19 +1014,29 @@ footer {
 </div>
 
 <script>
-const io = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    entry.target.classList.add('in');
-    io.unobserve(entry.target);
+/* Accessible reveal animation with reduced-motion fallback */
+
+if (
+  'IntersectionObserver' in window &&
+  !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    });
+  }, {threshold:0.12});
+
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  window.addEventListener('beforeprint', () => {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
   });
-}, {threshold:.15});
-
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-window.addEventListener('beforeprint', () => {
+} else {
   document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-});
+}
 </script>
 
 </body>
