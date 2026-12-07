@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,151 +6,479 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Résumé — Rozina Punjwani</title>
 <meta name="description" content="Rozina Punjwani's résumé: 8+ years of marketing, media and design across Canada, the UAE and Pakistan.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
 <style>
-  /* ===== Theme: change these to match your site exactly ===== */
-  :root{
-    --bg:#faf6f1;
-    --surface:#ffffff;
-    --ink:#1f1b2e;
-    --muted:#6b6678;
-    --accent:#e0533d;
-    --accent-2:#3b2f8f;
-    --line:#e8e1d8;
-    --radius:20px;
-    --shadow:0 10px 30px rgba(31,27,46,.08);
+:root {
+  --bg:#faf6f1;
+  --surface:#ffffff;
+  --ink:#1f1b2e;
+  --muted:#6b6678;
+  --accent:#e0533d;
+  --accent-2:#3b2f8f;
+  --line:#e8e1d8;
+  --radius:20px;
+  --shadow:0 10px 30px rgba(31,27,46,.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:#14121c;
+    --surface:#1d1a29;
+    --ink:#f3eff8;
+    --muted:#a49fb3;
+    --line:#2c2839;
+    --accent:#ff7a63;
+    --accent-2:#9d8cff;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
   }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:#14121c;--surface:#1d1a29;--ink:#f3eff8;--muted:#a49fb3;--line:#2c2839;
-      --accent:#ff7a63;--accent-2:#9d8cff;--shadow:0 10px 30px rgba(0,0,0,.35);
-    }
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+
+body {
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Inter,system-ui,sans-serif;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4 {
+  font-family:Fraunces,Georgia,serif;
+  letter-spacing:-.02em;
+}
+
+a {color:inherit}
+.wrap {max-width:1000px;margin:0 auto;padding:0 20px}
+section {padding:64px 0}
+
+.eyebrow {
+  font-size:.78rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:10px;
+}
+
+h2 {
+  font-size:clamp(1.7rem,4vw,2.4rem);
+  line-height:1.15;
+  margin-bottom:10px;
+}
+
+.lead {
+  color:var(--muted);
+  max-width:60ch;
+  margin-bottom:34px;
+}
+
+.top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 0;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:11px 20px;
+  border-radius:999px;
+  font-weight:600;
+  font-size:.92rem;
+  text-decoration:none;
+  border:1.5px solid var(--ink);
+  transition:.2s;
+  cursor:pointer;
+  background:none;
+  color:var(--ink);
+  font-family:inherit;
+}
+
+.btn:hover {transform:translateY(-2px)}
+.btn.primary {background:var(--ink);color:var(--bg)}
+.btn.accent {background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Hero */
+.hero {padding:36px 0 20px}
+
+.hero h1 {
+  font-size:clamp(2.2rem,6.5vw,4.4rem);
+  line-height:1.04;
+  max-width:16ch;
+}
+
+.hero h1 em {font-style:normal;color:var(--accent)}
+
+.hero p {
+  margin-top:20px;
+  color:var(--muted);
+  max-width:62ch;
+  font-size:1.06rem;
+}
+
+.chips {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:24px;
+}
+
+.chip {
+  padding:7px 14px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  border-radius:999px;
+  font-size:.85rem;
+  font-weight:500;
+  text-decoration:none;
+}
+
+a.chip:hover {border-color:var(--accent);color:var(--accent)}
+
+/* Global footprint */
+.map-card {
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:24px;
+  box-shadow:var(--shadow);
+}
+
+.map-card svg {width:100%;height:auto;display:block}
+
+.legend {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin-top:18px;
+}
+
+.legend div {
+  border-top:2px solid var(--line);
+  padding-top:10px;
+  font-size:.9rem;
+  color:var(--muted);
+}
+
+.legend b {
+  display:block;
+  color:var(--ink);
+  font-size:1rem;
+}
+
+.arc {
+  fill:none;
+  stroke:var(--accent);
+  stroke-width:2;
+  stroke-dasharray:6 7;
+  animation:dash 2.4s linear infinite;
+}
+
+.arc.b {stroke:var(--accent-2)}
+@keyframes dash {to {stroke-dashoffset:-26}}
+
+.pulse {
+  transform-origin:center;
+  transform-box:fill-box;
+  animation:pulse 2.2s ease-out infinite;
+}
+
+@keyframes pulse {
+  0% {transform:scale(1);opacity:.55}
+  100% {transform:scale(3.2);opacity:0}
+}
+
+/* Timeline */
+.timeline {
+  position:relative;
+  display:grid;
+  gap:18px;
+  padding-left:34px;
+}
+
+.timeline::before {
+  content:"";
+  position:absolute;
+  top:8px;
+  bottom:8px;
+  left:9px;
+  width:3px;
+  border-radius:3px;
+  background:linear-gradient(180deg,var(--accent),var(--accent-2));
+}
+
+.section-divider {
+  position:relative;
+  margin:20px 0 10px -34px;
+  padding-left:34px;
+}
+
+.section-divider h4 {
+  font-size:1.15rem;
+  color:var(--accent);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.05em;
+}
+
+.step {
+  position:relative;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:22px 24px;
+  box-shadow:var(--shadow);
+}
+
+.step::before {
+  content:"";
+  position:absolute;
+  top:28px;
+  left:-33px;
+  width:15px;
+  height:15px;
+  border-radius:50%;
+  background:var(--bg);
+  border:4px solid var(--accent);
+}
+
+.step .meta {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 12px;
+  align-items:center;
+  font-size:.8rem;
+  font-weight:600;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+
+.tag {
+  padding:3px 10px;
+  border-radius:999px;
+  background:var(--bg);
+  border:1px solid var(--line);
+  font-size:.72rem;
+  letter-spacing:.08em;
+}
+
+.step h3 {font-size:1.25rem;margin-top:6px}
+
+.step .co {
+  color:var(--accent-2);
+  font-weight:600;
+  font-size:.95rem;
+}
+
+.step .co small {color:var(--muted);font-weight:500}
+
+.step ul {
+  margin-top:12px;
+  padding-left:18px;
+  color:var(--muted);
+  font-size:.93rem;
+}
+
+.step li {margin-bottom:5px}
+.step li b {color:var(--ink);font-weight:600}
+
+.step p.desc {
+  margin-top:12px;
+  color:var(--muted);
+  font-size:.93rem;
+  line-height:1.6;
+}
+
+.step.now {
+  background:var(--ink);
+  color:var(--bg);
+  border-color:var(--ink);
+}
+
+.step.now .meta,
+.step.now .co,
+.step.now .co small,
+.step.now ul,
+.step.now li b,
+.step.now p.desc {color:var(--bg)}
+
+.step.now ul,.step.now p.desc {opacity:.9}
+.step.now .tag {background:transparent;border-color:rgba(255,255,255,.35)}
+.step.now::before {background:var(--accent);border-color:var(--bg)}
+
+.more {margin-top:26px;font-size:.95rem;color:var(--muted)}
+.more a {color:var(--accent);font-weight:600}
+
+/* Core pillars */
+.pillars {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+
+.pillar {
+  padding:22px;
+  border-radius:var(--radius);
+  background:var(--surface);
+  border:1px solid var(--line);
+}
+
+.pillar h3 {font-size:1.1rem;margin-bottom:4px}
+.pillar p {color:var(--muted);font-size:.9rem}
+
+/* Education */
+.grid2 {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+
+.card {
+  padding:22px;
+  border-radius:var(--radius);
+  background:var(--surface);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+
+.card .tag {display:inline-block;margin-bottom:8px}
+.card h3 {font-size:1.08rem}
+.card p {color:var(--muted);font-size:.9rem;margin-top:2px}
+
+.gpa {
+  display:inline-block;
+  margin-top:10px;
+  font-weight:600;
+  font-size:.85rem;
+  color:var(--accent);
+}
+
+/* Certifications */
+.certs {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+
+.cert {
+  padding:18px;
+  border-radius:16px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-left:4px solid var(--accent-2);
+}
+
+.cert b {display:block;font-size:.95rem}
+.cert span {color:var(--muted);font-size:.85rem}
+
+/* Community and recognition */
+.community-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+
+.community-card {
+  padding:22px;
+  border-radius:var(--radius);
+  background:var(--surface);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+
+.community-card h3 {font-size:1.08rem}
+.community-card p {color:var(--muted);font-size:.9rem;margin-top:5px}
+.community-card .tag {display:inline-block;margin-bottom:8px}
+
+/* CTA */
+.cta {
+  text-align:center;
+  background:var(--ink);
+  color:var(--bg);
+  border-radius:28px;
+  padding:52px 24px;
+}
+
+.cta h2 {margin-bottom:8px}
+.cta p {opacity:.75;margin-bottom:24px}
+
+.cta .row {
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.cta .btn {border-color:var(--bg);color:var(--bg)}
+.cta .btn.accent {border-color:var(--accent);color:#fff}
+
+footer {
+  padding:30px 0 50px;
+  color:var(--muted);
+  font-size:.85rem;
+  text-align:center;
+}
+
+/* Reveal animation */
+.reveal {
+  opacity:0;
+  transform:translateY(22px);
+  transition:opacity .7s,transform .7s;
+}
+
+.reveal.in {opacity:1;transform:none}
+
+@media (max-width:820px) {
+  .pillars,.legend,.grid2,.certs,.community-grid {
+    grid-template-columns:1fr;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-  h1,h2,h3,h4{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em}
-  a{color:inherit}
-  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-  section{padding:64px 0}
-  .eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
-  h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;margin-bottom:10px}
-  .lead{color:var(--muted);max-width:60ch;margin-bottom:34px}
 
-  .top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:10px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:1.5px solid var(--ink);transition:.2s;cursor:pointer;background:none;color:var(--ink);font-family:inherit}
-  .btn:hover{transform:translateY(-2px)}
-  .btn.primary{background:var(--ink);color:var(--bg)}
-  .btn.accent{background:var(--accent);border-color:var(--accent);color:#fff}
+  section {padding:48px 0}
+  .step {padding:20px 18px}
+}
 
-  /* hero */
-  .hero{padding:36px 0 20px}
-  .hero h1{font-size:clamp(2.2rem,6.5vw,4.4rem);line-height:1.04;max-width:16ch}
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero p{margin-top:20px;color:var(--muted);max-width:62ch;font-size:1.06rem}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-  .chip{padding:7px 14px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:.85rem;font-weight:500;text-decoration:none}
-  a.chip:hover{border-color:var(--accent);color:var(--accent)}
+@media (prefers-reduced-motion:reduce) {
+  .reveal {opacity:1;transform:none;transition:none}
+  .arc,.pulse {animation:none}
+}
 
-  /* map */
-  .map-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
-  .map-card svg{width:100%;height:auto;display:block}
-  .legend{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-  .legend div{border-top:2px solid var(--line);padding-top:10px;font-size:.9rem;color:var(--muted)}
-  .legend b{display:block;color:var(--ink);font-size:1rem}
-  .arc{fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:6 7;animation:dash 2.4s linear infinite}
-  .arc.b{stroke:var(--accent-2)}
-  @keyframes dash{to{stroke-dashoffset:-26}}
-  .pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2.2s ease-out infinite}
-  @keyframes pulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(3.2);opacity:0}}
-
-  /* timeline (vertical, grouped by era) */
-  .timeline{position:relative;display:grid;gap:18px;padding-left:34px}
-  .timeline::before{content:"";position:absolute;top:8px;bottom:8px;left:9px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--accent),var(--accent-2))}
-  
-  .section-divider{
-    position:relative;
-    margin:20px 0 10px -34px;
-    padding-left:34px;
-  }
-  .section-divider h4{
-    font-size:1.15rem;
-    color:var(--accent);
-    font-weight:700;
-    text-transform:uppercase;
-    letter-spacing:.05em;
+@media print {
+  body {background:#fff;color:#000}
+  .top,.cta {display:none}
+  .reveal {opacity:1!important;transform:none!important}
+  section {padding:22px 0}
+  .step,.card,.cert,.pillar,.community-card {
+    box-shadow:none;
+    break-inside:avoid;
   }
 
-  .step{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow)}
-  .step::before{content:"";position:absolute;top:28px;left:-33px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:4px solid var(--accent)}
-  .step .meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-  .tag{padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:.72rem;letter-spacing:.08em}
-  .step h3{font-size:1.25rem;margin-top:6px}
-  .step .co{color:var(--accent-2);font-weight:600;font-size:.95rem}
-  .step .co small{color:var(--muted);font-weight:500}
-  .step ul{margin-top:12px;padding-left:18px;color:var(--muted);font-size:.93rem}
-  .step li{margin-bottom:5px}
-  .step li b{color:var(--ink);font-weight:600}
-  .step p.desc{margin-top:12px;color:var(--muted);font-size:.93rem;line-height:1.6}
-  .step.now{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-  .step.now .meta,.step.now .co,.step.now .co small,.step.now ul,.step.now li b,.step.now p.desc{color:var(--bg)}
-  .step.now ul,.step.now p.desc{opacity:.9}
-  .step.now .tag{background:transparent;border-color:rgba(255,255,255,.35)}
-  .step.now::before{background:var(--accent);border-color:var(--bg)}
-  .more{margin-top:26px;font-size:.95rem;color:var(--muted)}
-  .more a{color:var(--accent);font-weight:600}
-
-  /* pillars */
-  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .pillar{padding:22px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
-  .pillar h3{font-size:1.1rem;margin-bottom:4px}
-  .pillar p{color:var(--muted);font-size:.9rem}
-
-  /* education / certs */
-  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  .card{padding:22px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
-  .card .tag{display:inline-block;margin-bottom:8px}
-  .card h3{font-size:1.08rem}
-  .card p{color:var(--muted);font-size:.9rem;margin-top:2px}
-  .gpa{display:inline-block;margin-top:10px;font-weight:600;font-size:.85rem;color:var(--accent)}
-  .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .cert{padding:18px;border-radius:16px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent-2)}
-  .cert b{display:block;font-size:.95rem}
-  .cert span{color:var(--muted);font-size:.85rem}
-
-  .cta{text-align:center;background:var(--ink);color:var(--bg);border-radius:28px;padding:52px 24px}
-  .cta h2{margin-bottom:8px}
-  .cta p{opacity:.75;margin-bottom:24px}
-  .cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-  .cta .btn{border-color:var(--bg);color:var(--bg)}
-  .cta .btn.accent{border-color:var(--accent);color:#fff}
-  footer{padding:30px 0 50px;color:var(--muted);font-size:.85rem;text-align:center}
-
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
-  .reveal.in{opacity:1;transform:none}
-
-  @media (max-width:820px){
-    .pillars,.legend,.grid2,.certs{grid-template-columns:1fr}
-    section{padding:48px 0}
-    .step{padding:20px 18px}
+  .step.now {
+    background:#fff;
+    color:#000;
+    border-color:#999;
   }
-  @media (prefers-reduced-motion:reduce){
-    .reveal{opacity:1;transform:none;transition:none}
-    .arc,.pulse{animation:none}
-  }
-  @media print{
-    body{background:#fff;color:#000}
-    .top,.cta,.legend+*{display:none}
-    .reveal{opacity:1!important;transform:none!important}
-    section{padding:22px 0}
-    .step,.card,.cert,.pillar{box-shadow:none;break-inside:avoid}
-    .step.now{background:#fff;color:#000;border-color:#999}
-    .step.now .meta,.step.now .co,.step.now .co small,.step.now ul,.step.now li b,.step.now p.desc{color:#000}
-  }
+
+  .step.now .meta,
+  .step.now .co,
+  .step.now .co small,
+  .step.now ul,
+  .step.now li b,
+  .step.now p.desc {color:#000}
+}
 </style>
 </head>
+
 <body>
 <div class="wrap">
 
@@ -162,7 +491,11 @@
   <header class="hero reveal">
     <div class="eyebrow">Résumé · Rozina Punjwani</div>
     <h1>Anatomy of a <em>marketing leader.</em></h1>
-    <p>Strategic Corporate Marketing Leader with 8+ years of international experience spanning Canada, the UAE, and Pakistan across digital marketing, advertising, media, and design. Expert in scaling brand equity, directing Product Lifecycle (PLC) strategies, and executing multi-channel campaigns across CPG/FMCG, B2B/B2C, tech, and retail sectors.</p>
+
+    <p>
+      Strategic marketing professional with 8+ years of international experience across Canada, the UAE and Pakistan. My background brings together brand stewardship, multi-channel campaign execution, media strategy, creative direction and cross-functional program management across B2B and B2C environments, including retail, technology and FMCG.
+    </p>
+
     <div class="chips">
       <span class="chip">North York, ON</span>
       <a class="chip" href="mailto:punjwanirozina@gmail.com">punjwanirozina@gmail.com</a>
@@ -171,11 +504,14 @@
     </div>
   </header>
 
-  <!-- MAP -->
+  <!-- GLOBAL FOOTPRINT -->
   <section id="footprint">
     <div class="eyebrow reveal">Global footprint</div>
     <h2 class="reveal">Three markets, one playbook</h2>
-    <p class="lead reveal">8+ years of work across Canada, the UAE and Pakistan, adapting strategy to local audiences while keeping the brand consistent.</p>
+    <p class="lead reveal">
+      8+ years of work across Canada, the UAE and Pakistan, adapting strategy to local audiences while keeping the brand consistent.
+    </p>
+
     <div class="map-card reveal">
       <svg viewBox="0 0 800 330" role="img" aria-label="Map connecting Canada, the UAE and Pakistan">
         <defs>
@@ -183,33 +519,41 @@
             <circle cx="2" cy="2" r="1.6" fill="var(--line)"/>
           </pattern>
         </defs>
+
         <rect x="0" y="0" width="800" height="330" rx="14" fill="url(#dots)"/>
-        <path class="arc"   d="M120 125 Q 400 -30 668 238"/>
+
+        <path class="arc" d="M120 125 Q 400 -30 668 238"/>
         <path class="arc b" d="M668 238 Q 700 200 728 238"/>
+
         <circle class="pulse" cx="120" cy="125" r="8" fill="var(--accent)"/>
         <circle cx="120" cy="125" r="9" fill="var(--accent)" stroke="var(--surface)" stroke-width="3"/>
         <text x="120" y="98" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="20" fill="var(--ink)">Canada</text>
+
         <circle class="pulse" cx="668" cy="238" r="8" fill="var(--accent-2)"/>
         <circle cx="668" cy="238" r="9" fill="var(--accent-2)" stroke="var(--surface)" stroke-width="3"/>
         <text x="660" y="280" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="20" fill="var(--ink)">UAE</text>
+
         <circle class="pulse" cx="728" cy="238" r="8" fill="var(--accent)"/>
         <circle cx="728" cy="238" r="9" fill="var(--accent)" stroke="var(--surface)" stroke-width="3"/>
         <text x="736" y="206" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="20" fill="var(--ink)">Pakistan</text>
       </svg>
+
       <div class="legend">
         <div><b>Canada</b>Mini Moes · A1 Dynamics</div>
         <div><b>UAE</b>ADCOMM DMCC</div>
-        <div><b>Pakistan</b>Starcom · Omnicom · Creafic · Funfox</div>
+        <div><b>Pakistan</b>Grand Insight · Starcom · Omnicom · Creafic · Funfox</div>
       </div>
     </div>
   </section>
 
-  <!-- TIMELINE -->
+  <!-- CAREER TIMELINE -->
   <section id="path">
     <div class="eyebrow reveal">Career pathway</div>
     <h2 class="reveal">From agency floor to brand leadership</h2>
-    <p class="lead reveal">Global networks sharpened the craft; hands-on brand ownership put it to work.</p>
-    
+    <p class="lead reveal">
+      Global networks sharpened the craft; hands-on brand ownership put it to work.
+    </p>
+
     <div class="timeline">
 
       <!-- CANADIAN EXPERIENCE -->
@@ -218,24 +562,32 @@
       </div>
 
       <div class="step now reveal">
-        <div class="meta"><span>2026</span><span class="tag">Canada</span></div>
+        <div class="meta">
+          <span>2026</span>
+          <span class="tag">Canada</span>
+        </div>
         <h3>Marketing &amp; Advertising Manager</h3>
-        <div class="co">Mini Moes.</div>
+        <div class="co">Mini Moes</div>
         <ul>
-          <li>Directing end-to-end multi-channel campaigns across two Toronto locations, driving a 20% increase in customer acquisition through targeted digital advertising, local marketing initiatives, and performance optimization.</li>
-          <li>Lead full-funnel marketing strategy across Google and Meta platforms, leveraging analytics and attribution insights to improve ROAS and acquisition efficiency.</li>
-          <li>Manage localized Google and Meta advertising, ad trafficking workflows, and audience targeting strategies to increase online orders, brand visibility, and in-store traffic.</li>
+          <li>Own the regional marketing calendar and coordinate multi-channel campaigns across two Toronto locations, contributing to a 20% increase in customer acquisition.</li>
+          <li>Coordinate campaign rollouts across digital, social, email and local marketing touchpoints, keeping messaging and promotions consistent across locations.</li>
+          <li>Work with leadership, sales and external vendors to plan promotional activity, manage campaign priorities and support local business objectives.</li>
+          <li>Use Google Analytics 4 and campaign performance data to assess results, identify opportunities and improve marketing effectiveness.</li>
         </ul>
       </div>
 
       <div class="step reveal">
-        <div class="meta"><span>2024 – 2025</span><span class="tag">Canada</span></div>
+        <div class="meta">
+          <span>2024 – 2025</span>
+          <span class="tag">Canada</span>
+        </div>
         <h3>Marketing Specialist</h3>
         <div class="co">A1 Dynamics Ltd.</div>
         <ul>
-          <li>Developed and executed B2B demand generation and go-to-market strategies that expanded partner engagement and strengthened channel growth frameworks.</li>
-          <li>Established strategic partnerships with technology leaders, including LS Central, leveraging market intelligence and competitive analysis to support business initiatives.</li>
-          <li>Led a full WordPress + Elementor website redesign and UX architecture overhaul, optimizing search pathways to drive a 40% increase in organic traffic and shorten sales cycles.</li>
+          <li>Developed and executed B2B demand generation and go-to-market strategies that expanded partner engagement and supported channel growth.</li>
+          <li>Created marketing content, sales enablement materials, email campaigns and lead-nurturing initiatives for Microsoft Dynamics and LS Central solutions.</li>
+          <li>Led a full WordPress + Elementor website redesign and UX architecture overhaul, optimizing search pathways to drive a 40% increase in organic traffic and support shorter sales cycles.</li>
+          <li>Collaborated with internal teams and technology partners to develop campaign content and communicate business solutions to target audiences.</li>
         </ul>
       </div>
 
@@ -245,17 +597,39 @@
       </div>
 
       <div class="step reveal">
-        <div class="meta"><span class="tag">Pakistan</span></div>
+        <div class="meta">
+          <span>2021 – 2022</span>
+          <span class="tag">Pakistan</span>
+        </div>
         <h3>Graphic Designer &amp; Content Developer</h3>
         <div class="co">Funfox Program <small>· Excellencia Learning</small></div>
-        <p class="desc">Designed branded educational content for Excellencia Learning, driving a 25% lift in student engagement while aligning assets with K-8 and international learning standards.</p>
+        <p class="desc">
+          Designed branded educational content, preschool learning worksheets and digital communication assets for Excellencia Learning, aligning creative materials with K–8 and international learning standards.
+        </p>
       </div>
 
       <div class="step reveal">
-        <div class="meta"><span class="tag">Pakistan</span></div>
+        <div class="meta">
+          <span>2018 – 2021</span>
+          <span class="tag">Pakistan</span>
+        </div>
         <h3>Founder &amp; Creative Director</h3>
         <div class="co">Creafic – Design Solutions</div>
-        <p class="desc">Led an independent design practice delivering brand identities, packaging, and marketing collateral across healthcare, retail, non-profit, and education. Directed high-visibility public welfare campaigns, including crisis-response assets for the Red Cross.</p>
+        <p class="desc">
+          Led an independent design practice delivering brand identities, packaging and marketing collateral across healthcare, retail, non-profit and education. Directed public-welfare creative work, including crisis-response assets for the Red Cross Netherlands.
+        </p>
+      </div>
+
+      <div class="step reveal">
+        <div class="meta">
+          <span>2017 – 2018</span>
+          <span class="tag">Pakistan</span>
+        </div>
+        <h3>Assistant Marketing Manager</h3>
+        <div class="co">Grand Insight</div>
+        <p class="desc">
+          Supported integrated marketing campaigns across e-commerce, IT services and automotive parts, coordinating campaign execution, marketing communications and client requirements across multiple projects.
+        </p>
       </div>
 
       <!-- EARLY CAREER -->
@@ -264,39 +638,77 @@
       </div>
 
       <div class="step reveal">
-        <div class="meta"><span class="tag">UAE</span></div>
+        <div class="meta">
+          <span>2016 – 2017</span>
+          <span class="tag">UAE</span>
+        </div>
         <h3>Media Executive</h3>
         <div class="co">ADCOMM DMCC</div>
-        <p class="desc">Architected annual client media frameworks using Ipsos market intelligence, managing campaign budgets and leading the retail launch strategy for Alcatel Mobile, capturing an estimated 45%+ Share of Voice (SOV).</p>
+        <p class="desc">
+          Developed annual client media frameworks using Ipsos market intelligence, managed campaign budgets and supported the retail launch strategy for Alcatel Mobile, capturing an estimated 45%+ Share of Voice (SOV).
+        </p>
       </div>
 
       <div class="step reveal">
-        <div class="meta"><span class="tag">Pakistan</span></div>
+        <div class="meta">
+          <span>2015 – 2016</span>
+          <span class="tag">Pakistan</span>
+        </div>
         <h3>Account Executive</h3>
         <div class="co">Manhattan International Pvt. Ltd. <small>· Omnicom Media Group</small></div>
-        <p class="desc">Served as strategic liaison for auto and banking accounts, synchronizing integrated campaign rollouts across print, TV, radio, and digital channels.</p>
+        <p class="desc">
+          Served as a strategic liaison for automotive and banking accounts, coordinating integrated campaign rollouts across print, TV, radio and digital channels.
+        </p>
       </div>
 
       <div class="step reveal">
-        <div class="meta"><span class="tag">Pakistan</span></div>
+        <div class="meta">
+          <span>2014 – 2015</span>
+          <span class="tag">Pakistan</span>
+        </div>
         <h3>Associate Media Planner</h3>
         <div class="co">Brainchild Communications <small>· Starcom Worldwide</small></div>
-        <p class="desc">Managed FMCG media strategies for Tang and Cadbury leveraging Kantar and Euromonitor data, executing multi-channel media plans that achieved a 30% sales uplift.</p>
+        <p class="desc">
+          Managed FMCG media strategies for Tang and Cadbury, leveraging Kantar and Euromonitor data and coordinating multi-channel media plans associated with a 30% seasonal sales uplift.
+        </p>
       </div>
 
     </div>
-    <p class="more reveal">Campaign case studies (Tang, Cadbury, A1 Dynamics, Red Cross, Alcatel): <a href="projects.html">see the portfolio →</a></p>
+
+    <p class="more reveal">
+      Campaign case studies (Tang, Cadbury, A1 Dynamics, Red Cross Netherlands, Alcatel):
+      <a href="projects.html">see the portfolio →</a>
+    </p>
   </section>
 
-  <!-- PILLARS -->
+  <!-- CORE PILLARS -->
   <section id="pillars">
     <div class="eyebrow reveal">Core pillars</div>
     <h2 class="reveal">What I bring to a team</h2>
-    <p class="lead reveal">&nbsp;</p>
+    <p class="lead reveal">
+      A blend of strategic thinking, creative execution and coordinated delivery.
+    </p>
+
     <div class="pillars">
-      <div class="pillar reveal"><h3>B2B / B2C Strategy</h3><p>Objectives, audiences and messaging that hold up in both boardrooms and checkout pages.</p></div>
-      <div class="pillar reveal"><h3>Go-To-Market Planning</h3><p>Launch plans that connect media, retail and digital into one coordinated push.</p></div>
-      <div class="pillar reveal"><h3>UX Architecture</h3><p>Websites structured to guide visitors toward the next step, and rank while doing it.</p></div>
+      <div class="pillar reveal">
+        <h3>B2B / B2C Strategy</h3>
+        <p>Objectives, audiences and messaging that hold up in both boardrooms and checkout pages.</p>
+      </div>
+
+      <div class="pillar reveal">
+        <h3>Go-To-Market Planning</h3>
+        <p>Launch plans that connect media, retail and digital into one coordinated push.</p>
+      </div>
+
+      <div class="pillar reveal">
+        <h3>UX Architecture</h3>
+        <p>Websites structured to guide visitors toward the next step, improve usability and support search visibility.</p>
+      </div>
+
+      <div class="pillar reveal">
+        <h3>Brand Stewardship &amp; Creative</h3>
+        <p>Consistent brand experiences through scalable creative templates, visual standards and coordinated vendor execution.</p>
+      </div>
     </div>
   </section>
 
@@ -304,12 +716,38 @@
   <section id="education">
     <div class="eyebrow reveal">Education</div>
     <h2 class="reveal">Learning across three countries</h2>
-    <p class="lead reveal">&nbsp;</p>
+    <p class="lead reveal">
+      Academic foundations in business, marketing and management.
+    </p>
+
     <div class="grid2">
-      <div class="card reveal"><span class="tag">Canada</span><h3>Diploma in Business Marketing</h3><p>Seneca Polytechnic | 2024 – 2025</p><span class="gpa">CGPA 3.8 · Honors</span></div>
-      <div class="card reveal"><span class="tag">Pakistan</span><h3>Bachelor of Business Administration</h3><p>SZABIST | 2010 – 2014</p><span class="gpa">CGPA 3.53 · Academic scholarship</span></div>
-      <div class="card reveal"><span class="tag">USA</span><h3>Graduate-Level Coursework (MBA)</h3><p>Indiana State University | 2022</p><span class="gpa">CGPA 4.0 · 100% scholarship &amp; graduate assistantship</span></div>
-      <div class="card reveal"><span class="tag">USA</span><h3>Undergraduate Coursework - Marketing Studies</h3><p>Collin College | 2023</p><span class="gpa">CGPA 4.0 · with President's &amp; Dean's list recognition</span></div>
+      <div class="card reveal">
+        <span class="tag">Canada</span>
+        <h3>Diploma in Business Marketing</h3>
+        <p>Seneca Polytechnic | 2024 – 2025</p>
+        <span class="gpa">CGPA 3.8 · Honors</span>
+      </div>
+
+      <div class="card reveal">
+        <span class="tag">Pakistan</span>
+        <h3>Bachelor of Business Administration</h3>
+        <p>SZABIST | 2010 – 2014</p>
+        <span class="gpa">CGPA 3.53 · Academic scholarship</span>
+      </div>
+
+      <div class="card reveal">
+        <span class="tag">USA</span>
+        <h3>Graduate-Level Coursework (MBA)</h3>
+        <p>Indiana State University | 2022</p>
+        <span class="gpa">CGPA 4.0 · 100% scholarship &amp; graduate assistantship</span>
+      </div>
+
+      <div class="card reveal">
+        <span class="tag">USA</span>
+        <h3>Undergraduate Coursework – Marketing Studies</h3>
+        <p>Collin College | 2023</p>
+        <span class="gpa">CGPA 4.0 · President's &amp; Dean's List recognition</span>
+      </div>
     </div>
   </section>
 
@@ -317,41 +755,92 @@
   <section id="certs">
     <div class="eyebrow reveal">Certifications</div>
     <h2 class="reveal">Always current</h2>
-    <p class="lead reveal">&nbsp;</p>
+    <p class="lead reveal">
+      Continued learning across marketing, creative tools and emerging technology.
+    </p>
+
     <div class="certs">
-      <div class="cert reveal"><b>LinkedIn Writing Certification</b><span>LinkedIn · 2024</span></div>
-      <div class="cert reveal"><b>Graphic Designing Certification</b><span>NIST (National Institute of Skilled Training · 2017</span></div>
-      <div class="cert reveal"><b>Google Ads Display Certification</b><span>Google · 2025</span></div>
-      <div class="cert reveal"><b>Inbound Marketing Certification</b><span>HubSpot Academy · 2025</span></div>
-      <div class="cert reveal"><b>Career Essentials in Generative AI</b><span>Microsoft &amp; LinkedIn · 2024</span></div>
-      <div class="cert reveal"><b>Introduction to Generative AI</b><span>Google Cloud · 2024</span></div>
+      <div class="cert reveal">
+        <b>LinkedIn Writing Certification</b>
+        <span>LinkedIn · 2024</span>
+      </div>
+
+      <div class="cert reveal">
+        <b>Graphic Designing Certification</b>
+        <span>NIST (National Institute of Skilled Training) · 2017</span>
+      </div>
+
+      <div class="cert reveal">
+        <b>Google Ads Display Certification</b>
+        <span>Google · 2025</span>
+      </div>
+
+      <div class="cert reveal">
+        <b>Inbound Marketing Certification</b>
+        <span>HubSpot Academy · 2025</span>
+      </div>
+
+      <div class="cert reveal">
+        <b>Career Essentials in Generative AI</b>
+        <span>Microsoft &amp; LinkedIn · 2024</span>
+      </div>
+
+      <div class="cert reveal">
+        <b>Introduction to Generative AI</b>
+        <span>Google Cloud · 2024</span>
+      </div>
     </div>
   </section>
 
-  <!-- COMMUNITY SERVICE -->
+  <!-- COMMUNITY & RECOGNITION -->
   <section id="community">
-    <div class="eyebrow reveal">Community service</div>
+    <div class="eyebrow reveal">Community &amp; recognition</div>
     <h2 class="reveal">Giving back through outreach and design</h2>
-    <p class="lead reveal">Beyond the day job, I put marketing and creative skills to work for community and institutional causes.</p>
-    <div class="grid2">
-      <article class="card give reveal">
+    <p class="lead reveal">
+      Beyond the day job, I put marketing, creative and communication skills to work for community and institutional causes.
+    </p>
+
+    <div class="community-grid">
+
+      <article class="community-card reveal">
         <span class="tag">Outreach · Education</span>
         <h3>Girl Guides Association</h3>
-        <p>Managed community outreach and environmental education programs, driving local awareness and volunteer engagement.</p>
+        <p>
+          Managed community outreach and environmental education programs, supporting local awareness and volunteer engagement.
+        </p>
+        <p><strong>Recognition:</strong> Commendation Certificate</p>
       </article>
-      <article class="card give reveal">
+
+      <article class="community-card reveal">
         <span class="tag">Design · Communications</span>
         <h3>Aga Khan Development Network (AKDN)</h3>
-        <p>Designed high-impact visual collateral and communication assets to support institutional initiatives and community programs.</p>
+        <p>
+          Designed visual collateral and communication assets to support institutional initiatives and community programs.
+        </p>
       </article>
+
+      <article class="community-card reveal">
+        <span class="tag">Award · Recognition</span>
+        <h3>Young Leaders’ &amp; Entrepreneurs’ Summit</h3>
+        <p>
+          Recognition and award associated with the Young Leaders’ &amp; Entrepreneurs’ Summit.
+        </p>
+      </article>
+
     </div>
-    <p class="more reveal">More public-welfare creative work, including the Red Cross heat wave campaign: <a href="projects.html">see the portfolio →</a></p>
+
+    <p class="more reveal">
+      More public-welfare creative work, including the Red Cross Netherlands heat wave campaign:
+      <a href="projects.html">see the portfolio →</a>
+    </p>
   </section>
 
+  <!-- CTA -->
   <section>
     <div class="cta reveal">
       <h2>Let's build something that grows.</h2>
-      <p>Open to conversations about brand, campaigns and growth.</p>
+      <p>Open to full-time and contract marketing opportunities in Toronto.</p>
+
       <div class="row">
         <a class="btn accent" href="mailto:punjwanirozina@gmail.com">Get in touch</a>
         <a class="btn" href="https://www.linkedin.com/in/rozinapunjwani/" target="_blank" rel="noopener">LinkedIn</a>
@@ -360,21 +849,27 @@
     </div>
   </section>
 
-  <footer>© 2026 Rozina Punjwani · <a href="index.html">Back to site</a></footer>
+  <footer>
+    © 2026 Rozina Punjwani · <a href="index.html">Back to site</a>
+  </footer>
+
 </div>
 
 <script>
-  const io = new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{
-      if(!e.isIntersecting) return;
-      e.target.classList.add('in');
-      io.unobserve(e.target);
-    });
-  },{threshold:.15});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  // make sure everything is visible when printing
-  window.addEventListener('beforeprint',()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')));
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('in');
+    io.unobserve(entry.target);
+  });
+}, {threshold:.15});
+
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+window.addEventListener('beforeprint', () => {
+  document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+});
 </script>
+
 </body>
 </html>
-```[cite: 9]
